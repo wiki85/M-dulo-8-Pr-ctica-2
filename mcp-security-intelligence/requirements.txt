@@ -1,0 +1,30 @@
+# MCP Framework (Recomendado por profesor - Requiere Python 3.10+)
+fastmcp>=2.0.0
+
+# APIs HTTP
+requests>=2.31.0
+aiohttp>=3.9.0
+
+# IA y APIs externas
+google-generativeai>=0.3.0  # Gemini SDK
+vt-py>=0.18.0  # VirusTotal (OBLIGATORIO)
+
+# Utilidades
+pydantic>=2.5.0  # Validación de datos
+python-dotenv>=1.0.0  # Gestión de secrets
+cachetools>=5.3.0  # Cache local de CVEs
+
+# CLI y desarrollo
+typer>=0.9.0  # CLI helpers
+rich>=13.7.0  # Pretty terminal output
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+httpx>=0.25.0  # Para test de APIs
+
+# Linting y formateo (opcional)
+black>=23.12.0
+ruff>=0.1.8
+mypy>=1.7.0

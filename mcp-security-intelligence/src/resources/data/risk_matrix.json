@@ -1,0 +1,123 @@
+{
+    "risk_matrix": {
+        "critical": {
+            "cvss_range": [
+                9.0,
+                10.0
+            ],
+            "sla": "24 horas",
+            "action": "Patch inmediato o controles compensatorios",
+            "escalation": "CISO + CTO + Board",
+            "communication": "Notificación inmediata a stakeholders",
+            "criteria": {
+                "public_exploit": true,
+                "external_exposure": true,
+                "critical_asset": true,
+                "active_exploitation": true
+            }
+        },
+        "high": {
+            "cvss_range": [
+                7.0,
+                8.9
+            ],
+            "sla": "72 horas",
+            "action": "Patch planificado con prioridad alta",
+            "escalation": "Security Manager + DevOps Lead",
+            "communication": "Actualización en daily security standup",
+            "criteria": {
+                "public_exploit": true,
+                "external_exposure": true,
+                "sensitive_data": true
+            }
+        },
+        "medium": {
+            "cvss_range": [
+                4.0,
+                6.9
+            ],
+            "sla": "30 días",
+            "action": "Patch en siguiente ciclo de mantenimiento",
+            "escalation": "SOC Team Lead",
+            "communication": "Incluir en weekly security report",
+            "criteria": {
+                "proof_of_concept_available": true,
+                "internal_system": true
+            }
+        },
+        "low": {
+            "cvss_range": [
+                0.1,
+                3.9
+            ],
+            "sla": "90 días",
+            "action": "Patch cuando sea conveniente",
+            "escalation": "No requerida",
+            "communication": "Monthly vulnerability report",
+            "criteria": {
+                "theoretical_only": true,
+                "limited_impact": true
+            }
+        }
+    },
+    "scoring_weights": {
+        "cvss_base": 0.35,
+        "exploitability": 0.25,
+        "asset_criticality": 0.20,
+        "data_sensitivity": 0.15,
+        "compliance_impact": 0.05
+    },
+    "asset_criticality_levels": {
+        "tier_1": {
+            "description": "Sistemas críticos de negocio",
+            "examples": [
+                "Producción web pública",
+                "Payment systems",
+                "Core databases"
+            ],
+            "multiplier": 1.5
+        },
+        "tier_2": {
+            "description": "Sistemas importantes",
+            "examples": [
+                "Internal applications",
+                "DevOps tools",
+                "Monitoring"
+            ],
+            "multiplier": 1.2
+        },
+        "tier_3": {
+            "description": "Sistemas de soporte",
+            "examples": [
+                "Development environments",
+                "Testing systems"
+            ],
+            "multiplier": 1.0
+        }
+    },
+    "compliance_frameworks": {
+        "RGPD": {
+            "breach_notification": "72 horas",
+            "data_protection_requirements": true
+        },
+        "PCI-DSS": {
+            "critical_patch_sla": "30 días",
+            "high_patch_sla": "90 días"
+        },
+        "ISO27001": {
+            "risk_assessment_required": true,
+            "control": "A.12.6.1"
+        },
+        "ENS": {
+            "categorias": [
+                "op.exp.8",
+                "op.pl.2"
+            ],
+            "niveles": [
+                "alto",
+                "medio",
+                "bajo"
+            ]
+        }
+    }
+}

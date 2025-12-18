@@ -1,0 +1,13 @@
+{
+    "mcpServers": {
+        "security-intelligence": {
+            "command": "/Users/wiki/Documents/My Project/Master AI in Cyber/Módulo 8 Práctica 2/.venv/bin/python",
+            "args": [
+                "/Users/wiki/Documents/My Project/Master AI in Cyber/Módulo 8 Práctica 2/mcp-security-intelligence/server.py"
+            ],
+            "env": {
+                "PYTHONPATH": "/Users/wiki/Documents/My Project/Master AI in Cyber/Módulo 8 Práctica 2/mcp-security-intelligence"
+            }
+        }
+    }
+}
